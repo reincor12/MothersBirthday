@@ -10,6 +10,10 @@
     -webkit-tap-highlight-color: transparent;
 }
 
+body {
+    background-color: #061F45;
+}
+
 
 /* #region СТРАНИЧКА 1*/
 .page1 {
